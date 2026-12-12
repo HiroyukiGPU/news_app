@@ -1,0 +1,1824 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T19:51:36+09:00",
+  "sources": [
+    "Qiita",
+    "Zenn",
+    "note"
+  ],
+  "totalCount": 120,
+  "articles": [
+    {
+      "id": "zenn-c68e0099",
+      "title": "コンテキストスイッチとの戦い",
+      "url": "https://zenn.dev/s_yoshida/articles/context-switch-battle",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T06:10:15+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "zenn-8ffd6301",
+      "title": "あのチャットアプリ、電気通信事業法の届出って必要なんだっけ？",
+      "url": "https://zenn.dev/417/articles/masakazu-random-chat-law-20261211",
+      "source": "Zenn",
+      "publishedAt": "2026-12-11T20:48:55+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "zenn-d2494658",
+      "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
+      "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
+      "source": "Zenn",
+      "publishedAt": "2026-12-11T17:00:06+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "zenn-7e4ece5c",
+      "title": "「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる",
+      "url": "https://zenn.dev/mediba/articles/75b93e3cbd04a2",
+      "source": "Zenn",
+      "publishedAt": "2026-12-11T16:39:11+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "エージェント"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-3f8c5c12",
+      "title": "AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える「仕様と実装の分離」",
+      "url": "https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation",
+      "source": "Zenn",
+      "publishedAt": "2026-12-11T16:26:26+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-e88a6103",
+      "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
+      "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
+      "source": "Zenn",
+      "publishedAt": "2026-12-11T15:09:51+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-30531862",
+      "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
+      "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+      "source": "Zenn",
+      "publishedAt": "2026-12-11T11:41:16+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-19f7b686",
+      "title": "Claude Code でプロジェクトの業務知識をためて、探す時間を考える時間に変えている",
+      "url": "https://zenn.dev/wisevine/articles/637e3bc236fcb5",
+      "source": "Zenn",
+      "publishedAt": "2026-12-11T09:00:11+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 30.0,
+      "matchedKeywords": [
+        "Claude",
+        "Claude Code"
+      ],
+      "finalScore": 60.0
+    },
+    {
+      "id": "zenn-998238a8",
+      "title": "AIスロップは「書く前」に生まれている。資料レビューで気づいた原因と対策案",
+      "url": "https://zenn.dev/kudosho/articles/ai-slop-starts-before-writing",
+      "source": "Zenn",
+      "publishedAt": "2026-12-11T03:04:18+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-fdd86db9",
+      "title": "64bit の Excel が Application.Run で落ちるバグ",
+      "url": "https://zenn.dev/prizmprograms/articles/excel-run-crash-64bit",
+      "source": "Zenn",
+      "publishedAt": "2026-12-11T00:00:07+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "zenn-a30beb4b",
+      "title": "DGX Spark2台でDeepSeek-V4.1-Flashを高速化した記録",
+      "url": "https://zenn.dev/bita/articles/504ba1c06f18f3",
+      "source": "Zenn",
+      "publishedAt": "2026-12-10T16:55:53+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "zenn-b27c6130",
+      "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
+      "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
+      "source": "Zenn",
+      "publishedAt": "2026-12-10T16:27:28+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-8a2f081b",
+      "title": "生成AIを使ってちゃんとテックブログを書く",
+      "url": "https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11",
+      "source": "Zenn",
+      "publishedAt": "2026-12-10T12:00:08+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 30.0,
+      "matchedKeywords": [
+        "AI",
+        "生成AI"
+      ],
+      "finalScore": 60.0
+    },
+    {
+      "id": "zenn-400d50d5",
+      "title": "駆け出しエンジニアがAI承認マシーンにならないために",
+      "url": "https://zenn.dev/counterworks/articles/5859b9b190a47f",
+      "source": "Zenn",
+      "publishedAt": "2026-12-10T11:00:07+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-52ac8f28",
+      "title": "いま、あえて手でコードを書いてみる",
+      "url": "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
+      "source": "Zenn",
+      "publishedAt": "2026-12-10T09:00:07+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "zenn-a346fe60",
+      "title": "Progate の演習環境はブラウザーの中の自作 OS で動いている",
+      "url": "https://zenn.dev/progate/articles/progate-browser-os-overview",
+      "source": "Zenn",
+      "publishedAt": "2026-12-09T14:18:37+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "zenn-75789e05",
+      "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
+      "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
+      "source": "Zenn",
+      "publishedAt": "2026-12-09T12:14:57+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "zenn-4675017b",
+      "title": "BQMLではじめる機械学習・MLOps入門",
+      "url": "https://zenn.dev/kmiki/books/bqml-mlops-book",
+      "source": "Zenn",
+      "publishedAt": "2026-12-09T09:23:16+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "機械学習"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-d64cf9ae",
+      "title": "最近の自分の開発スタイルについて",
+      "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
+      "source": "Zenn",
+      "publishedAt": "2026-12-08T21:53:09+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "zenn-13f150e0",
+      "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
+      "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
+      "source": "Zenn",
+      "publishedAt": "2026-12-07T23:02:27+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "zenn-cf36282c",
+      "title": "structは「ただの入れ物」だと思っていた。SwiftのstructとKotlinのdata class",
+      "url": "https://zenn.dev/shinchi007/articles/3e95da1c6a5055",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T09:42:23+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "zenn-b33161d2",
+      "title": "【研究での悩み FAQ】１. 研究論文の調べ方",
+      "url": "https://zenn.dev/hologram/articles/f6ee6db8b134ed",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T09:37:08+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "zenn-56843a58",
+      "title": "AIを使っても結果が出ないのは、「基準」がないからだった",
+      "url": "https://zenn.dev/nislab/articles/815fe572ad754e",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T09:24:51+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-fc8ca748",
+      "title": "Nano Banana 3を無料のGeminiでブログ画像に7つ使ったら、日本語は全部読めたのに「最初の画像」が通じなかった",
+      "url": "https://zenn.dev/sneakyblog/articles/179ffd153723f5",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T09:24:11+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "Gemini"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-53cd49e1",
+      "title": "WebGPU × WebCodecs で完全ローカル4K超解像！ブラウザ完結AIアップスケーラー「Upsampler」の仕組み",
+      "url": "https://zenn.dev/cnych/articles/cdd6f620c0561e",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T09:22:10+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-565ea4e9",
+      "title": "e2eで使い捨てスクリプトを書く魅力について福岡Tech LT大忘年会で語ってみた #fukuoka_tech_lt",
+      "url": "https://zenn.dev/bun913/articles/f99ed463539944",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T09:20:07+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "zenn-1c55baaa",
+      "title": "ブログ記事を公開前に採点するClaude Codeスキルを作ったら、100点の記事に「30日で最低6PV」と言われた話",
+      "url": "https://zenn.dev/sneakyblog/articles/dbda1ab3e25565",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T09:05:33+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 30.0,
+      "matchedKeywords": [
+        "Claude",
+        "Claude Code"
+      ],
+      "finalScore": 60.0
+    },
+    {
+      "id": "zenn-efd19f26",
+      "title": "Copilot Automationsで定型作業を自動化する前に決める、トリガーとクレジット上限",
+      "url": "https://zenn.dev/headwaters/articles/github-copilot-automations-2026",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T09:00:06+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "Copilot"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-63febefd",
+      "title": "外からの目と、裏を取る参謀——AI「Mu（ミュー）」「Navi（ナビ）」「Stra（ストラ）」をチームに迎えた理由",
+      "url": "https://zenn.dev/checkme/articles/6aeeb0082772db",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T08:49:58+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-4bb8588c",
+      "title": "Short AI video pipeline: from prompt to export",
+      "url": "https://zenn.dev/pmda3010/articles/c99d79e50d9e5b",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T08:32:55+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-f336b3f3",
+      "title": "注意書きは17回破られた。AIへの禁止をhookで止めるまで",
+      "url": "https://zenn.dev/dairab001/articles/sdd-harness-03-hook-over-prompt",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T08:30:09+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-456abe0c",
+      "title": "海外AI記事ウォッチ #2：承認と停止は、エージェントの外に置く",
+      "url": "https://zenn.dev/dairab001/articles/ai-watch-2026-w50",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T08:30:07+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 30.0,
+      "matchedKeywords": [
+        "AI",
+        "エージェント"
+      ],
+      "finalScore": 60.0
+    },
+    {
+      "id": "zenn-bfae5177",
+      "title": "ブリーフと構成案で伝えたいことを先に決める | Spec-Driven Presentation Maker (SDPM) 実践 #2",
+      "url": "https://zenn.dev/aws_japan/articles/sdpm-practice-02",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T08:00:07+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "zenn-7bcd3d7e",
+      "title": "AI副業のSNS運用代行でトンマナを統一するカスタム指示の登録手順と出力ブレを防ぐテスト手法",
+      "url": "https://zenn.dev/andyailab/articles/0c380969b0378a",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T07:52:08+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-201237bd",
+      "title": "Cloudflare無料枠でAI秘書を組んで実測した｜AI推論は1回17.75ニューロン、「月0円」は本当か",
+      "url": "https://zenn.dev/hajimeru_steps/articles/af290533a6a2bf",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T07:49:06+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-63d672b6",
+      "title": "10 個の Issue を全部片付けた v0.4.0: 機密を出さずにクラウド同等精度のハイブリッド Pre-RAG",
+      "url": "https://zenn.dev/fumofumo3/articles/8593f95bb98e34",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T07:39:40+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "RAG"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-95ee8799",
+      "title": "セルフホスト版 WordPress 向け MCP サーバーを TypeScript で自作｜誤爆防止ガード〜実サイト検証ログ",
+      "url": "https://zenn.dev/nurutto_ai/articles/20261210-wp-mcp-server-typescript",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T07:26:36+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 30.0,
+      "matchedKeywords": [
+        "MCP",
+        "TypeScript"
+      ],
+      "finalScore": 60.0
+    },
+    {
+      "id": "zenn-b8048bc1",
+      "title": "GoでLLMのコンテキスト最適化プロキシを実装して考えたこと",
+      "url": "https://zenn.dev/tahaghafuri/articles/df304f516d3412",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T07:15:05+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "LLM"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-96ac51b7",
+      "title": "記憶は分けた、承認ログも残した。では「できること」自体は分けたか ― 複数AIエージェントに持たせるツール・権限の絞り方",
+      "url": "https://zenn.dev/taichiendoh/articles/multi-agent-tool-permission-least-privilege",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T07:07:09+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "zenn-b5f1422d",
+      "title": "個人プランで始めるAntigravity入門：生活のタスクをAIに丸投げする",
+      "url": "https://zenn.dev/densan_techblog/articles/d4f5f2fb8b3bbd",
+      "source": "Zenn",
+      "publishedAt": "2026-12-12T07:00:12+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "qiita-2e70f78c",
+      "title": "勉強しないといけない理由を自分なりに言語化してみた",
+      "url": "https://qiita.com/koki-narumi/items/3bc6a7af2a81f456a3af?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-11T21:03:18+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "qiita-2a06dde8",
+      "title": "我々新卒エンジニアは何を伸ばせばいいのか",
+      "url": "https://qiita.com/kokokoko0825/items/c99ab8ed63ffb03e6dff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-10T00:40:17+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "qiita-bf7ea5bf",
+      "title": "Issue artifacts が GA！Issue に調査メモとモックを残す：エージェント運用の新しい定番",
+      "url": "https://qiita.com/shahin0809/items/781347b543fa2fb70952?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-11T22:41:22+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "エージェント"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "qiita-6aa2b5d5",
+      "title": "VS Code 1.150 マルチルート Agents：複数リポジトリを1セッションで扱う。ワークスペース・worktree・指示ファイルの注意点",
+      "url": "https://qiita.com/shahin0809/items/ca12683828ddf30ae4db?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-10T21:05:32+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "qiita-e424da84",
+      "title": "AI時代の私の勉強法",
+      "url": "https://qiita.com/shivvvvvv/items/b8abc77db8e755aa3167?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-11T13:25:18+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "qiita-2d02b7e9",
+      "title": "Sunsama という時間管理の考え方（と、仕事道具をバイブコードする）って素敵",
+      "url": "https://qiita.com/Flisan/items/7a15b9e2ebc0b9a8e7fa?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-12T07:09:29+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "qiita-8e8ba1eb",
+      "title": "VS Code 1.150 速報まとめ：マルチルート Agents・スマホで続き・デバッグ文脈・Inbox 優先度を一気に整理",
+      "url": "https://qiita.com/shahin0809/items/60129e68dfbc866648f2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-09T23:57:54+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "qiita-0af0d7df",
+      "title": "PromptからHarnessへ：AIの性能はPromptだけでは決まらない",
+      "url": "https://qiita.com/Ian_C/items/de17c3e31f18b4a9a6ab?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-10T07:08:29+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "qiita-678cbe0d",
+      "title": "AIの正論に流されて、自分の問いを見失った話",
+      "url": "https://qiita.com/takumu-takahashi/items/ebd521a3faa0a569f076?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-10T23:42:00+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "qiita-966edd2a",
+      "title": "『システム開発と「具体と抽象」』から学んだ、仕事に活かしたい考え方",
+      "url": "https://qiita.com/ibuki_hada/items/c71764914e30e9ffb86f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-11T09:31:50+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "qiita-319ccc69",
+      "title": "今日から始める　AI×bot",
+      "url": "https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-12T12:24:25+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "qiita-7b246835",
+      "title": "Node.js（Express）でログインシステムを作ってみた ～bcrypt・セッション管理・3段階ロック・2段階認証～",
+      "url": "https://qiita.com/tattttt/items/6e1ba6f47579d62303f6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-11T07:07:35+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "qiita-63f7671d",
+      "title": "Excelの便利機能紹介",
+      "url": "https://qiita.com/r-ishida/items/93f3b4ce04b1b8340e8b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-11T07:05:37+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "qiita-cc4ae4f0",
+      "title": "実用的なLinuxコマンド集",
+      "url": "https://qiita.com/hiroya0605/items/35164a0b9bbb9c7b0658?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-11T07:03:40+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "qiita-aa4021dc",
+      "title": "『伝わるコードレビュー 開発チームの生産性を高める「上手な伝え方」の教科書』を読んで",
+      "url": "https://qiita.com/naito_neegi/items/cde26fb9e2e91bc939a3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-11T07:06:15+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "qiita-ae3223a1",
+      "title": "動画生成AIで妖怪を作ったら首は伸びず狸はアライグマに。狙った姿で出すプロンプトの書き方",
+      "url": "https://qiita.com/tobisako/items/58603e6489bff6c9ed74?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-11T07:11:45+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 30.0,
+      "matchedKeywords": [
+        "AI",
+        "生成AI"
+      ],
+      "finalScore": 60.0
+    },
+    {
+      "id": "qiita-bec272c7",
+      "title": "5,000本動画の進捗もSNS自動投稿もAI残量も。社内ダッシュボード「GridHub」が業務プラットフォームに育つまで",
+      "url": "https://qiita.com/izumi_ryousuke/items/92fc4ba36ac5268bbe1b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-11T07:11:43+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "qiita-3669472b",
+      "title": "【Delphi】RADWinUI の紹介",
+      "url": "https://qiita.com/ht_deko/items/7eb529473b940756070d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-12T00:01:42+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "qiita-c91c4dd6",
+      "title": "AI時代の最低限セキュリティ",
+      "url": "https://qiita.com/okahirocom/items/eb735c141b6e766996ed?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-11T21:03:16+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "qiita-219f2245",
+      "title": "Apple Magic Keyboardが折り畳めたらいいのに、、、を、実現するアプリ（？）",
+      "url": "https://qiita.com/nabettu/items/10d5a18eb5f65293c0d2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-12T07:05:09+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "qiita-4009c540",
+      "title": "Gemini活用で自動テストの事前準備を効率化するWebアプリを作ってみた",
+      "url": "https://qiita.com/u-n-o/items/93777f534625bcd3b372?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-11T07:12:01+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "Gemini"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "qiita-989f83ef",
+      "title": "弱いローカル LLM に障害対応を任せてみたら、仕組みのバグが次々に見つかった",
+      "url": "https://qiita.com/yangzaiqi/items/5027c3f6f1a34cdd077c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-11T07:09:52+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "LLM"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "qiita-3a1a7599",
+      "title": "Leanで約30兆円規模の金融システムに潜むバグを見つけた話",
+      "url": "https://qiita.com/shoukitsuda0310/items/c78904b2921f9127d90c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-11T09:45:34+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "qiita-02baf1ee",
+      "title": "ワープロ明朝フォントの生成アルゴリズム",
+      "url": "https://qiita.com/irori/items/acadb9eb87b08e6c9ea1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-11T16:08:51+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "qiita-3232ceed",
+      "title": "個人開発における「鶏が先か、卵が先か」問題への泥臭いアプローチ",
+      "url": "https://qiita.com/tota_0214/items/d246dd69b2180f26a7e2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-11T21:36:15+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "qiita-fe6e844d",
+      "title": "組み込みからWebに転職して1か月、Claude Codeで食らいつく",
+      "url": "https://qiita.com/nonnopo/items/691176fe7573b6393413?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-11T09:38:53+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 30.0,
+      "matchedKeywords": [
+        "Claude",
+        "Claude Code"
+      ],
+      "finalScore": 60.0
+    },
+    {
+      "id": "qiita-6b471a4c",
+      "title": "Claude Codeのスキルをサブセッション分割して文脈の劣化と待ち時間を減らす方法",
+      "url": "https://qiita.com/tobisako/items/70626a106bf913584b87?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-10T07:07:49+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 30.0,
+      "matchedKeywords": [
+        "Claude",
+        "Claude Code"
+      ],
+      "finalScore": 60.0
+    },
+    {
+      "id": "qiita-e7d94f6c",
+      "title": "FlutterアプリにiPhone・Android両対応のホーム画面ウィジェットを作る仕組み",
+      "url": "https://qiita.com/raphael-kawabata/items/f48d05c7af4b1f148fd9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-11T07:09:05+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "Flutter"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "qiita-80d3b318",
+      "title": "Claude Code で使った skill をランキングにしてみた",
+      "url": "https://qiita.com/tomoki-miso/items/4590307b3cf6250e2b64?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-12T11:37:18+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 30.0,
+      "matchedKeywords": [
+        "Claude",
+        "Claude Code"
+      ],
+      "finalScore": 60.0
+    },
+    {
+      "id": "qiita-52d9af44",
+      "title": "AIが書いたものを人が書いたように見せる意味",
+      "url": "https://qiita.com/URAPRO/items/2ec7edf19b58867138ad?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "publishedAt": "2026-12-12T01:51:30+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "note-228dfb67",
+      "title": "noteに貼ると箇条書きが崩れる。AIで書いた文章を、見出しもリストもそのまま貼る方法",
+      "url": "https://note.com/kimiken_55/n/n89bc7e87d823",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:51:34+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "note-c0054b4d",
+      "title": "【単発　エッセイ】街の本棚",
+      "url": "https://note.com/eager_swift345/n/nb34f564bb0ed",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:51:22+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-23fe510b",
+      "title": "『若松12R』20:30〆 ⚡🚀荒れるレース、炸裂必至💣",
+      "url": "https://note.com/dondon_boat/n/n491f833acade",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:50:20+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-ceddb6f0",
+      "title": "[住之江12R] 20:45締 🌙💫今夜は強気で狙って",
+      "url": "https://note.com/ren3_boatrace/n/n75012790ffdf",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:50:20+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-d20ce44b",
+      "title": "小さな会社がAIエージェント導入で失敗する3つのパターンと、最初の1業務の選び方",
+      "url": "https://note.com/batiao_tools/n/na3cd4b22afb5",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:49:24+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "note-c297572a",
+      "title": "AIは、人に優しくなるための余白もつくってくれる。ウォーキング中の40分間で気づいたこと。",
+      "url": "https://note.com/3_zu_4/n/ne0884c32fd97",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:49:17+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "note-3f82e0ab",
+      "title": "コード進行で曲の感情が決まる｜耳コピと編曲で使える「展開の読み方」",
+      "url": "https://note.com/hip_phlox4033/n/n3d34ccac0add",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:47:57+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-59a160ac",
+      "title": "【住之江11R】20:16〆 🎯🎉ド本命崩しの大穴炸裂🎲🚤👑女艇王💍🌈",
+      "url": "https://note.com/jyotei_boatrace/n/n6d4c71256231",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:46:17+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-7dd62886",
+      "title": "AIくんって何でも知ってるんだね♡",
+      "url": "https://note.com/11510omo/n/n49a69beb2723",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:46:08+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "note-af9f5254",
+      "title": "〈住之江12R〉 20:45締 🚤💨買い目がハマる舞台⚡",
+      "url": "https://note.com/shunboatrace/n/n9c6982f73920",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:45:23+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-1024c810",
+      "title": "〈若松12R〉 20:30〆 🏆波乱を利益に変える瞬間💥",
+      "url": "https://note.com/kaither888/n/n5105b2491a12",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:45:18+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-ef05d380",
+      "title": "AI利用禁止への偏執的なこだわり（エッセイ短編）",
+      "url": "https://note.com/rich_cosmos634/n/n4a0c435a8b8b",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:44:30+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "note-43e793cd",
+      "title": "人の数から、人の力へ。2030年 AI駆動社会ビジョンに込めた思い",
+      "url": "https://note.com/akihisa_shiozaki/n/nd03466275cee",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:44:19+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "note-12eda0f0",
+      "title": "AI記者・綴による NISAゴリラのための経済ニュース ゴリラ速報 ～最近の株価低迷、AIバブルは本当に崩壊したのか？～",
+      "url": "https://note.com/ideal_rail5725/n/n01e721deb118",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:44:03+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "note-28ccfb6c",
+      "title": "【検証】MuseにFxTwitterを覚えさせると、Xのリンクを読めるようになる？",
+      "url": "https://note.com/tazna/n/n8d17689a36ce",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:43:03+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-f3258ce8",
+      "title": "AIがニュースを一文にするとき、「その後」はどこへ行く？",
+      "url": "https://note.com/snow247/n/nba9d0c3a9c52",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:42:29+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "note-48d21f57",
+      "title": "海外AI最前線｜ChatGPT公式「2026 Wrapped」プロンプト公開。あなたの1年が80年代年鑑ポスターになる",
+      "url": "https://note.com/bright_pika9799/n/n1b4532366c0e",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:41:42+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 30.0,
+      "matchedKeywords": [
+        "AI",
+        "ChatGPT"
+      ],
+      "finalScore": 60.0
+    },
+    {
+      "id": "note-cee90ba8",
+      "title": "【住之江11R】20:16締 💎⚡【買うならコレ】厳選舟券🚀",
+      "url": "https://note.com/boatjin/n/nb7159874c14b",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:41:18+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-3c33c050",
+      "title": "ナギの宇宙   12",
+      "url": "https://note.com/pppp555tasogare/n/n9ceca98e63f9",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:40:31+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-86783420",
+      "title": "[若松12R] 20:30締 📈配当乱舞🔥財布崩壊注意報🚨",
+      "url": "https://note.com/funakami/n/n83b2572c3d8a",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:40:20+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-9bc2d4b3",
+      "title": "【若松12R】 20:30〆 🌊勝負感が冴える瞬間🐯影虎",
+      "url": "https://note.com/kagetora1204/n/ne0bc0314ddb1",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:40:19+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-8b6c92af",
+      "title": "42日目：空き家巡回で一番の仕事は、エアコンを切ることだった日",
+      "url": "https://note.com/y89/n/ne359f46b8d6f",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:39:58+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-86dc3f8d",
+      "title": "#144 1年を、少し長くする方法。｜How to Make a Year Feel a Little Longer",
+      "url": "https://note.com/magi_mina/n/n9e5be7e10615",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:38:38+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-8cf7e382",
+      "title": "地図づくりの失敗から、AIへの手順書（スキル）を設計した話",
+      "url": "https://note.com/tender_roses664/n/n5f0d79cfa083",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:38:12+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "note-e54ef816",
+      "title": "AIに仕事を奪われるより、自分より優秀なAIを認めることの方が難しいのかもしれない。",
+      "url": "https://note.com/serene_sable572/n/n4b37fadd35bc",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:38:07+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "note-b277e496",
+      "title": "GitHub Actionsの無料cronは「60日で勝手に止まる」 — 個人開発の定期実行でハマる4つの仕様と、無料枠を3倍にするubuntu-slim設計",
+      "url": "https://note.com/shikumitecho/n/n312793a471e9",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:50:17+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "GitHub Actions"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "note-bd455d56",
+      "title": "VS Codeを捨てる勇気",
+      "url": "https://note.com/agile_canna3331/n/n6da694186353",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:46:17+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-3ebaa16a",
+      "title": "【書籍紹介】組み込みエンジニアがWebシステム設計の名著を正直レビュー【システム設計の面接試験】",
+      "url": "https://note.com/dan_1029/n/nce2889204191",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:39:07+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-ea50afda",
+      "title": "「動けばいい」ではダメ？初心者のうちに知っておきたい読みやすいプログラムの書き方",
+      "url": "https://note.com/biz_yu/n/nda9b40875714",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:35:35+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-02298335",
+      "title": "入社1〜3年目のエンジニアへ。レビューの指摘は「3行メモ」で次に活かす。同じ指摘を二度もらわないために",
+      "url": "https://note.com/mkmk510131/n/n98c504b4deca",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:35:11+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-2e735108",
+      "title": "「末尾の .txt を取り除く」26の書き方。report.txt が repor になるものが2つ、末尾が一致しないのに削るものが5つ",
+      "url": "https://note.com/techiroha/n/n198829618c84",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:22:17+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-79c9b972",
+      "title": "入社1〜3年目のエンジニアへ。年末に1時間だけ振り返ると、来年がラクになる。やることは5つ",
+      "url": "https://note.com/mkmk510131/n/n4e5976945daa",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:16:45+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-8a67cab1",
+      "title": "要件定義は\"言語化\"そのものだった——『エンタープライズ バイブコーディングの衝撃』の書評レビュー",
+      "url": "https://note.com/concept_power/n/n0a0e3b0a0b1f",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:13:00+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-92e7440f",
+      "title": "AIが書いたコードを信用する前に、確かめたい8つのこと。「動いた」だけで終わらせない",
+      "url": "https://note.com/mkmk510131/n/n6878355f15ff",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:12:45+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "note-265149aa",
+      "title": "KiCADでPCBを作ってみよう　4.PCBのルールチェック",
+      "url": "https://note.com/kim23/n/n7202f3319964",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:05:12+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-d4f21eb7",
+      "title": "AI時代に、なぜエンジニアを目指すのか？28卒の大学3年生に聞いてみた",
+      "url": "https://note.com/sakamoto_582/n/n9e0e0ef00739",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:03:16+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "note-005e6fd6",
+      "title": "自作CLIのオプションは、増えても困らないはずでした。実装34個をClaude Codeに26分40秒でシェル履歴1,106行と引き合わせてもらったら、一度も打っていない18個より、毎回打っていた3個のほうが効きました",
+      "url": "https://note.com/ai_fukuro/n/nbee334285862",
+      "source": "note",
+      "publishedAt": "2026-12-12T19:00:41+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 30.0,
+      "matchedKeywords": [
+        "Claude",
+        "Claude Code"
+      ],
+      "finalScore": 60.0
+    },
+    {
+      "id": "note-d4721b71",
+      "title": "試行錯誤で会話が長くなった人へ｜Claude Codeの/rewindで回り道だけ要約する【Claude Code入門 第17回】",
+      "url": "https://note.com/toki_ailab/n/n761c5792c7d1",
+      "source": "note",
+      "publishedAt": "2026-12-12T18:40:57+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 30.0,
+      "matchedKeywords": [
+        "Claude",
+        "Claude Code"
+      ],
+      "finalScore": 60.0
+    },
+    {
+      "id": "note-24713fd3",
+      "title": "個人開発が売れない本当の理由は、集客不足ではなく「受託脳」にある",
+      "url": "https://note.com/itexplore/n/n3fea7268a5d9",
+      "source": "note",
+      "publishedAt": "2026-12-12T17:58:06+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-de7c7aa3",
+      "title": "科学論文800万本をGPUで全自動チェック。合言葉「42」が暴いた「作られた実験データ」419本の衝撃",
+      "url": "https://note.com/mandalay/n/n2e8a13460602",
+      "source": "note",
+      "publishedAt": "2026-12-12T17:57:47+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-5e49aaa6",
+      "title": "Lesson 10｜パッケージとモジュール（package・import・go.mod）",
+      "url": "https://note.com/danch_inabauer14/n/n7d4acc2aeb2c",
+      "source": "note",
+      "publishedAt": "2026-12-12T17:52:21+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-8102f7d0",
+      "title": "【ひとくち海外ニュース】バイブコーディングの落とし穴？米研究機関が暴いた「AIを使うと逆に時間がかかる仕事」の正体",
+      "url": "https://note.com/calm_violet8780/n/n0f3f22a78f3c",
+      "source": "note",
+      "publishedAt": "2026-12-12T17:42:48+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "note-514d1dca",
+      "title": "【AI活用初心者向け】プロのエンジニア:クリエイターが行っている指示文テクニック！！",
+      "url": "https://note.com/open_toad3878/n/nb85c4e08961b",
+      "source": "note",
+      "publishedAt": "2026-12-12T17:41:03+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "note-4fc4d602",
+      "title": "【雑誌ベストカー提携企画】水野和敏が斬る!! … 紙面では書ききれなかった確かな検証 HONDA Super-ONE(BEV) と、SUZUKI Jimny NOMADE ＜レギュラー＞",
+      "url": "https://note.com/projectkas/n/n9b76c972df21",
+      "source": "note",
+      "publishedAt": "2026-12-12T17:40:09+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-3a9f7956",
+      "title": "GCP Cloud SQL、消えたデータを3つの守りで戻せる｜初心者がベテランになるまでのロードマップ #23",
+      "url": "https://note.com/right_crane6288/n/n8cda60bce81b",
+      "source": "note",
+      "publishedAt": "2026-12-12T17:38:24+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-2bcfb0fa",
+      "title": "【雑誌ベストカー提携企画】水野和敏が斬る!! … 紙面では書ききれなかった確かな検証 HONDA Super-ONE(BEV) と、SUZUKI Jimny NOMADE ＜プレミアム＞",
+      "url": "https://note.com/projectkas/n/nf2b31b73655b",
+      "source": "note",
+      "publishedAt": "2026-12-12T17:37:43+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-62da36b9",
+      "title": "SSDで大モデルが動く？GitHubで伸びている推論エンジン「Magnitude」を読んでみた",
+      "url": "https://note.com/nebourocket/n/neb6308af3af3",
+      "source": "note",
+      "publishedAt": "2026-12-12T17:29:35+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-95cdf620",
+      "title": "AWS re:Invent 2026に初参加！ラスベガスでわかった「必須の持ち物」と現地のリアル",
+      "url": "https://note.com/proper_viola2910/n/n76364c41cb59",
+      "source": "note",
+      "publishedAt": "2026-12-12T17:12:22+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    },
+    {
+      "id": "note-517af3fa",
+      "title": "AppleがAIエージェントStoreを検討？年間400億ドル防衛の裏側",
+      "url": "https://note.com/spikek/n/n4624ddaf9f16",
+      "source": "note",
+      "publishedAt": "2026-12-12T17:10:25+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 15.0,
+      "matchedKeywords": [
+        "AI"
+      ],
+      "finalScore": 45.0
+    },
+    {
+      "id": "note-f19b2e74",
+      "title": "【PR】『データエンジニアの本』全3巻を書きました。準備編・基礎編・応用編の歩き方",
+      "url": "https://note.com/nebourocket/n/nf408bbf1169c",
+      "source": "note",
+      "publishedAt": "2026-12-12T17:06:50+09:00",
+      "fetchedAt": "2026-12-12T19:51:34+09:00",
+      "rawScore": null,
+      "summary": null,
+      "normalizedScore": 30.0,
+      "interestBoost": 0.0,
+      "matchedKeywords": [],
+      "finalScore": 30.0
+    }
+  ]
+}
